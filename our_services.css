@@ -1,0 +1,72 @@
+.main_image{
+    background: url(static/4.jpg) no-repeat;
+    height: 70vh;
+    background-size: cover;
+    position: relative;
+}
+.gym{
+    text-align: center;
+}
+
+.gym{
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    
+}
+.gym h1{
+    text-align: center;
+    font-size: 2.5rem;
+
+}
+.form_code .input_code{
+    display: block;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 2rem;
+    padding: .6rem;
+    border: none;
+}
+.form_code button{
+    width: 40%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    border-radius: .4rem;
+    margin-top: 1rem;
+
+}
+/* section starts here */
+.sevices{ 
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.services_list{
+    float: left;
+    width: 30%;
+    margin-left: 3rem;
+    margin-top: 4rem;
+    transition: ease-in;
+
+}
+
+.services h3{
+    margin-top: 1rem;
+    text-align: center;
+    color: crimson;
+}
+.services p {
+    text-align: center;
+    color: black;
+}
+.image{
+    transition: all 1s ease-in-out;
+}
+.image:hover{
+    transform: scale(1.1);
+}

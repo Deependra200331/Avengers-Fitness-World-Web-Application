@@ -1,0 +1,19 @@
+.container{
+    width: 50%;
+    background-color: khaki;
+    padding: top 2rem; 
+    
+}
+.form_data{
+    text-align: center;
+}
+.dn{
+    display: block;
+    width: 80%;
+    border-radius: 4rem;
+    padding:.6rem;
+    justify-self:center;
+    text-align: center;
+    
+    
+}
